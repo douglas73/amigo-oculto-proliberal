@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "^(?!flyer_ao\.webp$|proliberal_logo_amigo_oculto\.webp$).+">
+    Require all denied
+</FilesMatch>

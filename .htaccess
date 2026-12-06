@@ -1,0 +1,14 @@
+# Apache 2.4 — instalação com a raiz do projeto como diretório web.
+# Preferível: DocumentRoot apontando para public/ e storage fora da área web.
+Options -Indexes
+DirectoryIndex index.php
+RewriteEngine On
+# Não servir arquivos privados nem scripts auxiliares.
+RewriteRule ^(?:index\.php)?$ public/index.php [END]
+RewriteRule ^ - [F,L]
+
+# Configure no servidor ou descomente e ajuste (nunca publique segredos no Git):
+# SetEnv AO_STORAGE_DIR "/home/USUARIO/amigo-oculto-storage"
+# SetEnv AO_SETUP_TOKEN "TOKEN_ALEATORIO"
+# SetEnv AO_MAIL_FROM "amigooculto@seudominio.com.br"
+# SetEnv AO_APP_URL "https://seudominio.com.br/amigo-oculto"

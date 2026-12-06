@@ -1,0 +1,8 @@
+/storage/*
+!/storage/.htaccess
+/demo/
+/storage-demo/
+*.bak
+.env
+.env.*
+/public/assets/.flyer-*
